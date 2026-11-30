@@ -27,7 +27,8 @@
 │   ├── causes-hypotheses.md     # 핵심 원인과 검증 가설
 │   ├── segment-map.md           # 세그먼트 맵
 │   ├── solution-som.md          # 솔루션 정의와 SOM
-│   └── problem-importance-*.md  # 문제별 임팩트 비즈니스 중요성 평가
+│   ├── problem-importance-*.md  # 문제별 임팩트 비즈니스 중요성 평가
+│   └── opportunity-*.md         # 문제별 기회·공백 영역
 ├── prototype/
 │   └── concept-prototype.html   # 인터뷰에서 보여 줄 1~3화면 개념 프로토타입
 └── interviews/                  # 5단계 고객 인터뷰
