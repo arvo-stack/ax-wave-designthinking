@@ -30,7 +30,8 @@
 │   ├── problem-importance-*.md  # 문제별 임팩트 비즈니스 중요성 평가
 │   ├── opportunity-*.md         # 문제별 기회·공백 영역
 │   ├── problem-tree-*.md        # 문제별 문제나무 (뿌리·줄기·가지와 순환 고리)
-│   └── service-focus-*.md       # 서비스로 풀 수 있는 영역 평가와 포커스
+│   ├── service-focus-*.md       # 서비스로 풀 수 있는 영역 평가와 포커스
+│   └── competitors-hr-tools.md  # 가치관 갈등 대화 관련 기존 HR 도구 사례
 ├── prototype/
 │   └── concept-prototype.html   # 인터뷰에서 보여 줄 1~3화면 개념 프로토타입
 └── interviews/                  # 5단계 고객 인터뷰
