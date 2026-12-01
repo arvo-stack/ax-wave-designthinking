@@ -24,6 +24,7 @@
 │   ├── status-report.md         # 현황 분석 노트
 │   ├── stakeholders.md          # 이해관계자 목록 (수혜자 / 지불자)
 │   ├── market-tam-sam.md        # TAM·SAM 시장 분석
+│   ├── market-sources/          # 시장 리서치 원자료 (A 기존 솔루션 · B 기업 지출 · C 지불 의사 · D 정부 지원)
 │   ├── causes-hypotheses.md     # 핵심 원인과 검증 가설
 │   ├── segment-map.md           # 세그먼트 맵
 │   ├── solution-som.md          # 솔루션 정의와 SOM
