@@ -28,6 +28,7 @@
 │   ├── causes-hypotheses.md     # 핵심 원인과 검증 가설
 │   ├── segment-map.md           # 세그먼트 맵
 │   ├── solution-som.md          # 솔루션 정의와 SOM
+│   ├── service-concept.md       # 서비스 기획서 (말문 · 사용자·루프·화면)
 │   ├── problem-importance-*.md  # 문제별 임팩트 비즈니스 중요성 평가
 │   ├── opportunity-*.md         # 문제별 기회·공백 영역
 │   ├── problem-tree-*.md        # 문제별 문제나무 (뿌리·줄기·가지와 순환 고리)
