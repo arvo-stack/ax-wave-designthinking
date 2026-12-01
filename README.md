@@ -35,6 +35,7 @@
 │   ├── service-focus-*.md       # 서비스로 풀 수 있는 영역 평가와 포커스
 │   └── competitors-hr-tools.md  # 가치관 갈등 대화 관련 기존 HR 도구 사례
 ├── prototype/
+│   ├── demo-page-plan.md        # 서비스 소개 + 데모 페이지 제작 계획서 (섹션·대상별 설득·워크플로우)
 │   └── concept-prototype.html   # 인터뷰에서 보여 줄 1~3화면 개념 프로토타입
 └── interviews/                  # 5단계 고객 인터뷰
     ├── persona-cards.md         # 인터뷰 대상 페르소나 카드
